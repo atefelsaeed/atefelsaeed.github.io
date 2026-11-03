@@ -9,7 +9,7 @@ Personal portfolio of **Atef Elsaeed**, Senior Flutter Developer based in Cairo,
 Senior Flutter Developer with 5+ years building production mobile apps in fintech, government and consumer products. Co-founder of Adrenaline Platform and Dikirnis On.
 
 - **Sulfah** — lending app, 500K+ downloads
-- **Dikirnis On** — local super-app I built solo, 2,500+ users in 5 months
+- **Dikirnis On** — local super-app I built solo, 4,300+ users since launch
 - **Prime Source** — Hajj operations app, cut from 250 MB to 85 MB
 - **Miqat** — free, ad-free Islamic companion app
 

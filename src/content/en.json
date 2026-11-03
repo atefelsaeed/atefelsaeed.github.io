@@ -45,14 +45,14 @@
     { "id": "years", "label": "years with Flutter" },
     { "id": "apps", "label": "apps shipped" },
     { "id": "sulfah", "label": "downloads on Sulfah" },
-    { "id": "dikirnis", "label": "Dikirnis On users in 5 months" }
+    { "id": "dikirnis", "label": "Dikirnis On users" }
   ],
   "slides": [
     {
       "id": "dikirnis", "name": "Dikirnis On", "sub": "10+ sectors",
       "tiles": ["Doctors", "Jobs", "Market", "Offers", "Services", "Education", "Sports", "Food"],
       "newTile": "New sector",
-      "cards": [{ "b": "2,500+ users · 500+ businesses", "s": "within 5 months of launch" }]
+      "cards": [{ "b": "4,300+ users · 500+ businesses", "s": "since the May 2026 launch" }]
     },
     {
       "id": "miqat", "name": "Miqat", "sub": "Islamic companion",
@@ -85,7 +85,7 @@
     "paras": [
       "I'm <strong>Atef Elsaeed</strong>, a Senior Flutter Developer based in Cairo. Since 2021 I've built and maintained mobile apps for fintech companies, government bodies and consumer products, including a lending app with <strong>500K+ downloads</strong>.",
       "I like owning the whole path: architecture, development, testing and the release to App Store and Google Play. I care about apps that stay fast and stable as they grow, and I once made a large Hajj app <strong>65% smaller</strong> by rebuilding its structure.",
-      "Outside my day job I run three products. I lead the tech team at <strong>Adrenaline Platform</strong>, I'm the only mobile developer behind <strong>Dikirnis On</strong>, a local super-app that reached 2,500+ users in its first five months, and I'm building <strong>Belmally</strong>, a multi-tenant ERP, on my own."
+      "Outside my day job I run three products. I lead the tech team at <strong>Adrenaline Platform</strong>, which has passed 9,000 users on Google Play and the App Store, I'm the only mobile developer behind <strong>Dikirnis On</strong>, a local super-app that has 4,300+ users since its May 2026 launch, and I'm building <strong>Belmally</strong>, a multi-tenant ERP, on my own."
     ],
     "hl": [
       { "t": "Flutter & Dart", "d": "Production apps on Android and iOS from one codebase." },
@@ -133,12 +133,12 @@
       },
       {
         "current": true, "when": "Apr 2026 – now", "role": "Co-Founder & Sole Mobile Developer", "org": "Dikirnis On", "kind": "Venture", "venture": true,
-        "bullets": ["Local super-app with 10+ sectors and a separate merchant app", "2,500+ users and 500+ businesses within 5 months of launch", "Data-driven nested categories that go live from the dashboard with no app update"],
+        "bullets": ["Local super-app with 10+ sectors and a separate merchant app", "4,300+ users and 500+ businesses since launch", "Data-driven nested categories that go live from the dashboard with no app update"],
         "chips": ["Bloc", "go_router", ".NET API"]
       },
       {
         "current": true, "when": "Jan 2025 – now", "role": "Co-Founder & Tech Team Lead", "org": "Adrenaline Platform", "kind": "Venture", "venture": true,
-        "bullets": ["Lead the mobile, backend and DevOps team", "Delivered mobile apps, web platform and admin dashboard", "Run sprint planning and the full release cycle"],
+        "bullets": ["Lead the mobile, backend and DevOps team", "Delivered mobile apps, web platform and admin dashboard", "9,000+ users across Google Play and the App Store", "Run sprint planning and the full release cycle"],
         "chips": ["Leadership", "CI/CD"]
       },
       {
@@ -207,12 +207,12 @@
   "cases": [
     {
       "id": "dikirnis",
-      "seo": { "title": "Dikirnis On case study: a local super-app in Flutter | Atef Elsaeed", "description": "How I built Dikirnis On alone: a Flutter super-app with 10+ sectors, 2,500+ users and 500+ businesses in 5 months, using one data-driven listing UI." },
+      "seo": { "title": "Dikirnis On case study: a local super-app in Flutter | Atef Elsaeed", "description": "How I built Dikirnis On alone: a Flutter super-app with 10+ sectors, 4,300+ users and 500+ businesses, using one data-driven listing UI." },
       "tag": "Co-founder · sole mobile developer",
       "title": "Dikirnis On",
       "summary": [
         { "dt": "Context", "dd": "A local super-app for Dikirnis, Egypt. One place for 10+ sectors: doctors and clinic bookings, jobs, a buy-and-sell market, stores and offers, home and car services, education, sports, restaurant ordering and local news. A second app, Dikirnis On Pro, lets businesses run their own store." },
-        { "dt": "Result", "dd": "2,500+ users and 500+ registered businesses within 5 months of the May 2026 launch." }
+        { "dt": "Result", "dd": "4,300+ users and 500+ registered businesses since the May 2026 launch." }
       ],
       "more": [
         { "dt": "My role", "dd": "Co-founder and the only mobile developer. I built both apps with Flutter, Bloc and go_router, integrated with a .NET REST API, and handle every store release." },
@@ -454,7 +454,7 @@
     { "id": "belmally", "n": "Belmally ERP", "c": "Enterprise", "d": "Multi-tenant ERP for distribution, retail and light manufacturing: a NestJS API, a React dashboard, a Flutter desktop POS and a field-sales app. Built solo.", "m": "In development" },
     { "id": "qsalary", "n": "QSalary", "c": "Fintech", "d": "Earned wage access app. Led development of financial flows, authentication and deep linking.", "m": "40K+ downloads · no longer on the stores" },
     { "id": "sulfah", "n": "Sulfah", "c": "Fintech", "d": "Lending app. Built iOS Live Activities, deep linking, secure auth and improved onboarding.", "m": "500K+ downloads" },
-    { "id": "dikirnis", "n": "Dikirnis On", "c": "Super-app", "d": "Local super-app with 10+ sectors, bookings, jobs and a market. Co-founder and sole mobile developer.", "m": "2,500+ users" },
+    { "id": "dikirnis", "n": "Dikirnis On", "c": "Super-app", "d": "Local super-app with 10+ sectors, bookings, jobs and a market. Co-founder and sole mobile developer.", "m": "4,300+ users" },
     { "id": "dikirnis-pro", "n": "Dikirnis On Pro", "c": "Super-app", "d": "Merchant app: store management, products and offers, orders, analytics, QR codes and job postings." },
     { "id": "atlas", "n": "Atlas", "c": "Travel", "d": "Travel and booking app with an AI travel assistant. Building the Flutter chat experience.", "m": "In development" },
     { "id": "dhahirah", "n": "Dhahirah Governorate Portal", "c": "Government", "d": "Official citizen app for Dhahirah, Oman: news, projects, events, open data and e-services." },

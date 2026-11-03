@@ -12,7 +12,7 @@
 
 ## Case studies
 
-- [Dikirnis On](https://atefelsaeed.github.io/projects/dikirnis/): local super-app built solo, 2,500+ users in 5 months
+- [Dikirnis On](https://atefelsaeed.github.io/projects/dikirnis/): local super-app built solo, 4,300+ users since its May 2026 launch
 - [Prime Source](https://atefelsaeed.github.io/projects/prime-source/): Hajj operations app, cut from 250 MB to 85 MB
 - [Miqat](https://atefelsaeed.github.io/projects/miqat/): free, ad-free Islamic companion app
 - [RepoSphere](https://atefelsaeed.github.io/projects/reposphere/): one dashboard for GitHub, GitLab, Azure DevOps and Gitea repos, PRs and issues
