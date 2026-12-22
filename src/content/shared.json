@@ -58,7 +58,7 @@
     { "id": "years", "count": 5, "text": "5", "suffix": "+" },
     { "id": "apps", "count": 15, "text": "15", "suffix": "+" },
     { "id": "sulfah", "count": 500, "text": "500", "suffix": "K+" },
-    { "id": "dikirnis", "count": 4300, "text": "4,300", "suffix": "+", "sep": true }
+    { "id": "dikirnis", "count": 5000, "text": "5,000", "suffix": "+", "sep": true }
   ],
   "slides": [
     { "id": "dikirnis", "icon": "DO", "gradient": "linear-gradient(135deg,#0A63C2,#12A3C9)" },
