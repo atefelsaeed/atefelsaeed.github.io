@@ -31,6 +31,9 @@
 
 ## Articles
 
+- [The invoices that gave up after five tries](https://atefelsaeed.github.io/blog/invoices-that-gave-up/): an offline sales queue that dropped invoices silently, and the retry rules that replaced it
+- [Printing a PDF on an 80 mm thermal printer from Flutter](https://atefelsaeed.github.io/blog/pdf-on-thermal-printer/): pages as dots over Bluetooth, and why A4 comes out unreadable
+- [The empty inbox that wasn't empty](https://atefelsaeed.github.io/blog/inbox-false-all-clear/): showing partial failures when an app asks several servers at once
 - [Why Asr was five minutes late in Reykjavik](https://atefelsaeed.github.io/blog/asr-five-minutes-late/): an input read at midnight instead of noon, and the second calculator that found it
 - [The prayer time that was one hour wrong, one day a year](https://atefelsaeed.github.io/blog/prayer-time-one-hour-early/): a Dart DateTime rounding bug on the night the clock goes back
 - [How I built my bilingual portfolio without a framework](https://atefelsaeed.github.io/blog/portfolio-without-a-framework/): a static site in English and Arabic built by a Node script, and the tests that protect it

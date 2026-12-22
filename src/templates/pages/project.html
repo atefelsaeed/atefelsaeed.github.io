@@ -1,6 +1,12 @@
   <section class="page">
     <div class="crumbs" role="navigation" aria-label="{{projectPage.breadcrumb}}"><a href="{{page.home}}">{{projectPage.home}}</a><span aria-hidden="true">/</span><a href="{{page.projectsHref}}">{{projectPage.projects}}</a><span aria-hidden="true">/</span><span aria-current="page">{{case.title}}</span></div>
     {{#with case}}{{> *template}}{{/with}}
+    {{#if caseArticles}}<div class="case-articles">
+      <h2>{{projectPage.articlesLabel}}</h2>
+      <div class="posts">{{#each caseArticles}}
+        <a class="post" href="{{href}}"><div class="post-meta"><span class="tag">{{tag}}</span><span class="label">{{readMin}} {{@root.blog.minRead}}</span></div><h3>{{title}}</h3><p>{{description}}</p></a>{{/each}}
+      </div>
+    </div>{{/if}}
     <div class="case-nav" role="navigation" aria-label="{{projectPage.more}}">
       <a class="case-nav-link prev" href="{{prevCase.href}}"><span class="label">{{projectPage.prev}}</span><b>{{prevCase.title}}</b></a>
       <a class="case-nav-link next" href="{{nextCase.href}}"><span class="label">{{projectPage.next}}</span><b>{{nextCase.title}}</b></a>

@@ -58,6 +58,7 @@ async function loadArticles(shared, code) {
     for (const key of ['title', 'description', 'tag']) if (!front[key]) throw new Error(`${where}: front matter needs "${key}"`);
     if (!shared.blog.categories.includes(meta.category)) throw new Error(`Article "${meta.id}" has the unknown category "${meta.category}"`);
     const { html, toc, words } = renderMarkdown(body);
+    if (meta.case && !shared.cases.some((c) => c.id === meta.case)) throw new Error(`Article "${meta.id}" belongs to the unknown case study "${meta.case}"`);
     out.push({ ...meta, ...front, html, toc, readMin: String(Math.max(1, Math.ceil(words / 200))) });
   }
   return out.sort((a, b) => b.date.localeCompare(a.date));
@@ -168,12 +169,14 @@ function pageContext(data, langs, byKey, page) {
     ctx.seo = { title: p.seoTitle, description: p.seoDescription, ogTitle: p.seoTitle, ogDescription: p.seoDescription, image: defaultImage };
   } else if (page.kind === 'article') {
     const a = data.articles.find((x) => x.id === page.slug);
+    const articleImage = `${data.site.origin}/og/blog/${a.id}-${data.page.code}.png`;
     ctx.article = {
       ...a,
       hasToc: a.toc.length >= 3,
+      caseHref: a.case ? `/${data.page.base}projects/${a.case}/` : null,
       related: data.articles.filter((x) => x.id !== a.id && x.category === a.category).slice(0, 2),
     };
-    ctx.seo = { title: `${a.title} | ${data.blog.title}`, description: a.description, ogTitle: a.title, ogDescription: a.description, image: defaultImage, type: 'article' };
+    ctx.seo = { title: `${a.title} | ${data.blog.title}`, description: a.description, ogTitle: a.title, ogDescription: a.description, image: articleImage, type: 'article' };
     ctx.articleLd = {
       '@context': 'https://schema.org',
       '@type': 'Article',
@@ -182,13 +185,14 @@ function pageContext(data, langs, byKey, page) {
       datePublished: a.date,
       dateModified: a.date,
       inLanguage: data.page.code,
-      image: defaultImage,
+      image: articleImage,
       mainEntityOfPage: page.url,
       author: { '@type': 'Person', name: data.person.name, url: data.site.origin },
     };
   } else {
     const c = data.cases.find((x) => x.id === page.slug);
     ctx.case = { ...c, template: `cases/${c.id}` };
+    ctx.caseArticles = data.articles.filter((a) => a.case === c.id);
     ctx.seo = { title: c.seo.title, description: c.seo.description, ogTitle: c.seo.title, ogDescription: c.seo.description, image: `${data.site.origin}/og/${c.id}.png` };
     const at = data.cases.indexOf(c);
     const link = (x) => ({ title: x.title, href: `/${data.page.base}projects/${x.id}/` });

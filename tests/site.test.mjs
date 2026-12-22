@@ -105,13 +105,16 @@ test('hreflang points every page at its translation', () => {
   }
 });
 
-test('case studies get their own share image; every other page uses the default one', async () => {
+test('case studies and articles get their own share image; every other page uses the default one', async () => {
   for (const p of pages) {
     const image = meta(p.html, 'property', 'og:image');
-    const expected = p.kind === 'project' ? `${new URL(p.url).origin}/og/${p.key.split(':')[1]}.png` : `${new URL(p.url).origin}/og-image.png`;
+    const id = p.key.split(':')[1];
+    const file = { project: `og/${id}.png`, article: `og/blog/${id}-${p.code}.png` }[p.kind] ?? 'og-image.png';
+    const expected = `${new URL(p.url).origin}/${file}`;
     assert.equal(image, expected, p.file);
   }
   for (const c of shared.cases) assert.ok(await exists(join(out, 'og', `${c.id}.png`)), `run: python3 scripts/make-og.py (no og/${c.id}.png)`);
+  for (const a of shared.articles) for (const code of ['en', 'ar']) assert.ok(await exists(join(out, 'og/blog', `${a.id}-${code}.png`)), `run: node scripts/make-article-og.mjs (no og/blog/${a.id}-${code}.png)`);
 });
 
 test('BreadcrumbList structured data: Home > Projects > case study (or Home > Blog > article), never on the home page', () => {
@@ -335,6 +338,21 @@ test('articles: a page per language with its metadata, structured data and a way
       assert.ok(p.html.includes('class="prose"') && !p.html.includes('<script>alert'), `${p.file}: body is rendered`);
       assert.match(p.html, new RegExp(`href="${ofKind(code, 'blog')[0].href}"`), `${p.file}: links back to the blog`);
       assert.match(p.html, /<link rel="alternate" type="application\/rss\+xml"/, p.file);
+    }
+  }
+});
+
+test('an article and its case study link to each other, and every article ends with a way to get in touch', () => {
+  for (const code of ['en', 'ar']) {
+    const home = ofKind(code, 'home')[0];
+    for (const a of shared.articles) {
+      const article = pages.find((p) => p.key === `article:${a.id}` && p.code === code);
+      const foot = /<footer class="article-foot">[\s\S]*?<\/footer>/.exec(article.html)[0];
+      assert.ok(foot.includes(`href="${home.href}#contact"`), `${article.file}: contact link`);
+      if (!a.case) continue;
+      const study = pages.find((p) => p.key === `project:${a.case}` && p.code === code);
+      assert.ok(foot.includes(`href="${study.href}"`), `${article.file}: links to ${study.href}`);
+      assert.ok(study.html.includes(`href="${article.href}"`), `${study.file}: links to ${article.href}`);
     }
   }
 });

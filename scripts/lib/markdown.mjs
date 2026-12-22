@@ -1,5 +1,5 @@
 // A small Markdown renderer for the articles: front matter, headings, paragraphs, lists, quotes, code blocks,
-// images, and inline code, bold, italic and links. Everything else is escaped text, so an article can never inject markup.
+// images with an optional size (![alt](/a.png =1180x520)), and inline code, bold, italic and links. Everything else is escaped text, so an article can never inject markup.
 
 const escapeHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -9,7 +9,7 @@ function inline(text) {
   const codes = [];
   let s = text.replace(/`([^`]+)`/g, (_, c) => `\u0000${codes.push(`<code>${escapeHtml(c)}</code>`) - 1}\u0000`);
   s = escapeHtml(s);
-  s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g, (_, alt, src) => `<img src="${src}" alt="${alt}" loading="lazy">`);
+  s = s.replace(/!\[([^\]]*)\]\(([^)\s]+)(?: =(\d+)x(\d+))?\)/g, (_, alt, src, w, h) => `<img src="${src}" alt="${alt}"${w ? ` width="${w}" height="${h}"` : ''} loading="lazy">`);
   s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, label, url) => {
     if (!/^(https?:\/\/|mailto:|\/|#)/.test(url)) throw new Error(`Unsafe or relative link in an article: ${url}`);
     const external = /^https?:/.test(url);

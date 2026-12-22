@@ -15,7 +15,11 @@
 {{{article.html}}}
     </div>
     <footer class="article-foot">
-      <a class="btn" href="{{page.blogHref}}">{{blogPage.back}}</a>
+      <div class="author">
+        <img src="/{{files.avatar}}" alt="{{hero.avatarAlt}}" width="56" height="56" loading="lazy">
+        <div><b>{{blogPage.author}}</b><p>{{blogPage.authorText}}</p></div>
+      </div>
+      <div class="cta"><a class="btn primary" href="{{page.home}}#contact">{{projectPage.ctaButton}}</a>{{#if article.caseHref}}<a class="btn" href="{{article.caseHref}}">{{blogPage.caseLink}}</a>{{/if}}<a class="btn" href="{{page.blogHref}}">{{blogPage.back}}</a></div>
     </footer>
     {{#if article.related}}<section class="related" aria-labelledby="related-h">
       <h2 id="related-h">{{blogPage.related}}</h2>

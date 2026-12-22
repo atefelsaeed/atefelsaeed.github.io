@@ -152,7 +152,10 @@
     "back": "All articles",
     "related": "Keep reading",
     "toc": "In this article",
-    "rss": "RSS feed"
+    "rss": "RSS feed",
+    "author": "Written by Atef Elsaeed",
+    "authorText": "Senior Flutter developer in Cairo. I'm open to senior roles, remote or in Cairo, and selected freelance projects.",
+    "caseLink": "See the project"
   },
   "projectPage": {
     "breadcrumb": "Breadcrumb",
@@ -164,7 +167,8 @@
     "more": "More case studies",
     "prev": "Previous case study",
     "next": "Next case study",
-    "ctaButton": "Get in touch"
+    "ctaButton": "Get in touch",
+    "articlesLabel": "Written about this project"
   },
   "cases": [
     {

@@ -132,8 +132,11 @@
     ]
   },
   "articles": [
-    { "id": "asr-five-minutes-late", "date": "2026-12-22", "category": "mobile" },
-    { "id": "prayer-time-one-hour-early", "date": "2026-12-22", "category": "mobile" },
+    { "id": "invoices-that-gave-up", "date": "2026-12-22", "category": "mobile", "case": "belmally" },
+    { "id": "pdf-on-thermal-printer", "date": "2026-12-22", "category": "mobile", "case": "xprinter" },
+    { "id": "asr-five-minutes-late", "date": "2026-12-22", "category": "mobile", "case": "miqat" },
+    { "id": "inbox-false-all-clear", "date": "2026-12-22", "category": "mobile", "case": "reposphere" },
+    { "id": "prayer-time-one-hour-early", "date": "2026-12-22", "category": "mobile", "case": "miqat" },
     { "id": "portfolio-without-a-framework", "date": "2026-10-28", "category": "general" }
   ],
   "blog": {
