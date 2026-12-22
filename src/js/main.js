@@ -68,6 +68,8 @@
       });
     }, { threshold: 0.12 });
     items.forEach(function (el) { io.observe(el); });
+    // Bars outside a reveal block have nothing to trigger them, so they start right away.
+    if (bars.length && !bars[0].closest('.reveal')) setTimeout(showBars, 200);
     setTimeout(function () { items.forEach(function (el) { el.classList.remove('pending'); }); showBars(); }, 3000);
   } else { showBars(); }
 

@@ -19,6 +19,12 @@
 - [Belmally ERP](https://atefelsaeed.github.io/projects/belmally/): ERP with a web app, a desktop POS and a mobile sales app
 - [XPrinter](https://atefelsaeed.github.io/projects/xprinter/): Android app that prints PDFs on 80 mm Bluetooth thermal printers, used by a client
 
+## Other published apps
+
+- [Dikirnis On Pro](https://play.google.com/store/apps/details?id=com.dkonline.vendor): merchant app for Dikirnis On
+- [Adrenaline Platform](https://play.google.com/store/apps/details?id=com.adrenaline.user): learning app for medical and academic courses, 9,000+ users
+- [EgyPharm](https://play.google.com/store/apps/details?id=com.adrenaline.egypharm): B2B app for licensed pharmacies, built by the Adrenaline team
+
 ## Open source
 
 - [global_prayer_times](https://pub.dev/packages/global_prayer_times): Dart package for prayer times on top of adhan, taken from Miqat ([source](https://github.com/atefelsaeed/global_prayer_times))

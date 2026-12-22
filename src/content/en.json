@@ -85,7 +85,7 @@
     "paras": [
       "I'm <strong>Atef Elsaeed</strong>, a Senior Flutter Developer based in Cairo. Since 2021 I've built and maintained mobile apps for fintech companies, government bodies and consumer products, including a lending app with <strong>500K+ downloads</strong>.",
       "I like owning the whole path: architecture, development, testing and the release to App Store and Google Play. I care about apps that stay fast and stable as they grow, and I once made a large Hajj app <strong>65% smaller</strong> by rebuilding its structure.",
-      "Outside my day job I run three products. I lead the tech team at <strong>Adrenaline Platform</strong>, which has passed 9,000 users on Google Play and the App Store, I'm the only mobile developer behind <strong>Dikirnis On</strong>, a local super-app that has 5,000+ users since its May 2026 launch, and I'm building <strong>Belmally</strong>, a multi-tenant ERP, on my own."
+      "Outside my day job I run three products. I lead the tech team at <strong>Adrenaline Platform</strong>, which has passed 9,000 users on Google Play and the App Store. I'm the only mobile developer behind <strong>Dikirnis On</strong>, a local super-app that has 5,000+ users since its May 2026 launch. And I'm building <strong>Belmally</strong>, a multi-tenant ERP, on my own."
     ],
     "hl": [
       { "t": "Flutter & Dart", "d": "Production apps on Android and iOS from one codebase." },
@@ -138,7 +138,7 @@
       },
       {
         "current": true, "when": "Jan 2025 – now", "role": "Co-Founder & Tech Team Lead", "org": "Adrenaline Platform", "kind": "Venture", "venture": true,
-        "bullets": ["Lead the mobile, backend and DevOps team", "Delivered mobile apps, web platform and admin dashboard", "9,000+ users across Google Play and the App Store", "Run sprint planning and the full release cycle"],
+        "bullets": ["Lead the mobile, backend and DevOps team", "Shipped the Adrenaline learning app, EgyPharm for pharmacies, a web platform and an admin dashboard", "9,000+ users across Google Play and the App Store", "Run sprint planning and the full release cycle"],
         "chips": ["Leadership", "CI/CD"]
       },
       {
@@ -285,12 +285,12 @@
       "title": "RepoSphere",
       "summary": [
         { "dt": "Context", "dd": "A unified dashboard for developers who work across many repositories on more than one Git provider. Repos, commits, pull requests, issues, releases, notifications and gists from GitHub, GitLab, Azure DevOps and Gitea in one place, instead of switching between tabs and accounts." },
-        { "dt": "Technical decisions", "dd": "Clean Architecture with domain, data and presentation layers, Riverpod for state and GoRouter for navigation. Each provider has its own data source behind one repository, so GitLab was added without touching the screens. GitHub sign-in uses the OAuth Device Flow, tokens live in secure storage, and an expired token anywhere in the app logs the user out through one global observer." }
+        { "dt": "Technical decisions", "dd": "Clean Architecture with domain, data and presentation layers, Riverpod for state and GoRouter for navigation. Each provider has its own data source behind one repository, so GitLab was added without touching the screens. Accounts connect with a token, or the OAuth Device Flow for GitHub, tokens live in the device's secure storage, and when an account fails to load the app says so instead of quietly showing a shorter list." }
       ],
       "more": [
         { "dt": "My role", "dd": "Built solo and open source, from the product spec and design system to the code. Flutter, web-first, with the same codebase targeting Android, iOS, macOS, Windows and Linux." },
         { "dt": "Quality", "dd": "GitHub Actions runs static analysis, tests and a web build on every push. Sentry for crash reporting. Work is planned in sprints and documented in the repository." },
-        { "dt": "Next", "dd": "Multi-account support, so one person can connect several GitHub and GitLab accounts, for example one per client." }
+        { "dt": "Next", "dd": "Bitbucket support, inline review comments in the diff, and store releases. Several accounts per provider, for example one per client, already work." }
       ],
       "links": [{ "label": "Try the live demo" }, { "label": "View the code on GitHub" }],
       "asideLabel": "How RepoSphere brings providers together",
@@ -298,7 +298,10 @@
       "providersLabel": "Many providers, one dashboard",
       "tree": [
         { "t": "GitHub", "c": [{ "t": "Personal repos" }, { "t": "Organizations" }] },
-        { "t": "GitLab", "c": [{ "t": "Projects" }, { "t": "More accounts (next)", "ok": true }] }
+        { "t": "GitLab", "c": [{ "t": "Projects" }, { "t": "Self-hosted" }] },
+        { "t": "Azure DevOps" },
+        { "t": "Forgejo / Gitea" },
+        { "t": "Bitbucket (next)", "ok": true }
       ],
       "modules": [
         { "t": "Repos & files", "d": "branch selector, syntax highlighting" },
@@ -451,23 +454,25 @@
     }
   },
   "projects": [
-    { "id": "reposphere", "n": "RepoSphere", "c": "Open source", "d": "One dashboard for GitHub, GitLab, Azure DevOps and Gitea repos, PRs, issues and notifications. Flutter web-first, Clean Architecture, Riverpod, CI.", "m": "In active development", "links": [{ "label": "Live demo" }, null] },
-    { "id": "global-prayer-times", "n": "global_prayer_times", "c": "Open source", "d": "Dart package on top of adhan, taken from Miqat: high-latitude and polar rules, the device clock change, a noon-shadow Asr fix and an Umm al-Qura correction. Cross-checked against a second calculator.", "m": "Published on pub.dev" },
-    { "id": "belmally", "n": "Belmally ERP", "c": "Enterprise", "d": "Multi-tenant ERP for distribution, retail and light manufacturing: a NestJS API, a React dashboard, a Flutter desktop POS and a field-sales app. Built solo.", "m": "In development" },
-    { "id": "qsalary", "n": "QSalary", "c": "Fintech", "d": "Earned wage access app. Led development of financial flows, authentication and deep linking.", "m": "40K+ downloads · no longer on the stores" },
-    { "id": "sulfah", "n": "Sulfah", "c": "Fintech", "d": "Lending app. Built iOS Live Activities, deep linking, secure auth and improved onboarding.", "m": "500K+ downloads" },
     { "id": "dikirnis", "n": "Dikirnis On", "c": "Super-app", "d": "Local super-app with 10+ sectors, bookings, jobs and a market. Co-founder and sole mobile developer.", "m": "5,000+ users" },
     { "id": "dikirnis-pro", "n": "Dikirnis On Pro", "c": "Super-app", "d": "Merchant app: store management, products and offers, orders, analytics, QR codes and job postings." },
-    { "id": "atlas", "n": "Atlas", "c": "Travel", "d": "Travel and booking app with an AI travel assistant. Building the Flutter chat experience.", "m": "In development" },
-    { "id": "dhahirah", "n": "Dhahirah Governorate Portal", "c": "Government", "d": "Official citizen app for Dhahirah, Oman: news, projects, events, open data and e-services." },
-    { "id": "takamol-survey", "n": "Takamol Survey", "c": "Government", "d": "Field survey app for the Saudi Ministry of Transport with offline data collection and tablet layouts." },
-    { "id": "prime-source", "n": "Prime Source", "c": "Religious", "d": "Hajj operations app for 5 user roles. Cut size from 250 MB to 85 MB.", "m": "−65% app size" },
+    { "id": "sulfah", "n": "Sulfah", "c": "Fintech", "d": "Lending app. Built iOS Live Activities, deep linking, secure auth and improved onboarding.", "m": "500K+ downloads" },
+    { "id": "adrenaline", "n": "Adrenaline Platform", "c": "Education", "d": "Learning app for medical and academic courses: video lectures, quizzes, certificates and tools for teachers and universities. Co-founder and tech team lead.", "m": "9,000+ users" },
+    { "id": "egypharm", "n": "EgyPharm", "c": "Healthcare", "d": "B2B app for licensed pharmacies: trade slow-moving stock, cover shortages, hire pharmacists and reach distributors. Built by the Adrenaline team I lead.", "m": "New from Adrenaline" },
+    { "id": "belmally", "n": "Belmally ERP", "c": "Enterprise", "d": "Multi-tenant ERP for distribution, retail and light manufacturing: a NestJS API, a React dashboard, a Flutter desktop POS and a field-sales app. Built solo.", "m": "In development" },
     { "id": "miqat", "n": "Miqat", "c": "Religious", "d": "Free, ad-free Islamic companion: prayer times, Tajweed Mushaf, Quran audio, Hadith and Athkar.", "m": "Solo project" },
+    { "id": "global-prayer-times", "n": "global_prayer_times", "c": "Open source", "d": "Dart package on top of adhan, taken from Miqat: high-latitude and polar rules, the device clock change, a noon-shadow Asr fix and an Umm al-Qura correction. Cross-checked against a second calculator.", "m": "Published on pub.dev" },
+    { "id": "reposphere", "n": "RepoSphere", "c": "Open source", "d": "One dashboard for GitHub, GitLab, Azure DevOps and Gitea repos, PRs, issues and notifications. Flutter web-first, Clean Architecture, Riverpod, CI.", "m": "In active development", "links": [{ "label": "Live demo" }, null] },
+    { "id": "prime-source", "n": "Prime Source", "c": "Religious", "d": "Hajj operations app for 5 user roles. Cut size from 250 MB to 85 MB.", "m": "−65% app size" },
+    { "id": "qsalary", "n": "QSalary", "c": "Fintech", "d": "Earned wage access app. Led development of financial flows, authentication and deep linking.", "m": "40K+ downloads · no longer on the stores" },
+    { "id": "dhahirah", "n": "Dhahirah Governorate Portal", "c": "Government", "d": "Official citizen app for Dhahirah, Oman: news, projects, events, open data and e-services." },
+    { "id": "atlas", "n": "Atlas", "c": "Travel", "d": "Travel and booking app with an AI travel assistant. Building the Flutter chat experience.", "m": "In development" },
+    { "id": "takamol-survey", "n": "Takamol Survey", "c": "Government", "d": "Field survey app for the Saudi Ministry of Transport with offline data collection and tablet layouts." },
     { "id": "gateplus", "n": "GatePlus", "c": "Recruitment", "d": "Recruitment platform used by multiple companies. Led a team of 10+ engineers." },
-    { "id": "performs", "n": "Performs", "c": "Fitness", "d": "Fitness tracking app for athletes with workout plans, progress analytics and social features." },
-    { "id": "fmac", "n": "FMAC", "c": "Enterprise", "d": "Facility management app for maintenance scheduling, asset tracking and reports." },
     { "id": "delta-oil", "n": "Delta Oil", "c": "Enterprise", "d": "Field operations and inventory app. Improved stability as downloads grew from 1K to 5K+.", "m": "5K+ downloads" },
     { "id": "xprinter", "n": "XPrinter App", "c": "Tools", "d": "Android app that prints PDFs on 80 mm Bluetooth thermal printers by rendering each page to an image and sending ESC/POS commands.", "m": "Used by a client" },
+    { "id": "performs", "n": "Performs", "c": "Fitness", "d": "Fitness tracking app for athletes with workout plans, progress analytics and social features." },
+    { "id": "fmac", "n": "FMAC", "c": "Enterprise", "d": "Facility management app for maintenance scheduling, asset tracking and reports." },
     { "id": "tikitaka", "n": "TikiTaka", "c": "Sports", "d": "Football community app for organizing matches, managing teams and player stats." },
     { "id": "future-shops", "n": "Future Shops", "c": "E-commerce", "d": "Shopping app with secure checkout and live inventory." },
     { "id": "xo-egypt", "n": "XO Egypt", "c": "E-commerce", "d": "Food delivery app with live order tracking on Google Maps, payments and push notifications." },

@@ -85,7 +85,7 @@ section + section { border-top: 1px solid var(--line); }
 .about-text { display: grid; gap: 16px; font-size: 1.02rem; max-width: 62ch; }
 .about-text strong { color: var(--fg); }
 .highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-content: start; }
-.hl { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: grid; gap: 6px; transition: transform .25s, border-color .25s; }
+.hl { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; display: grid; gap: 6px; align-content: start; transition: transform .25s, border-color .25s; }
 .hl:hover { transform: translateY(-3px); border-color: var(--accent); }
 .hl svg { width: 22px; height: 22px; color: var(--accent); }
 .hl h3 { font-family: var(--body); font-size: 0.98rem; font-weight: 600; }
@@ -110,10 +110,10 @@ section + section { border-top: 1px solid var(--line); }
 .job::before { content: ""; position: absolute; left: -27px; top: 26px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--accent); }
 .job.current::before { background: var(--accent); box-shadow: 0 0 0 5px var(--accent-soft); }
 .job .when { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 3px; }
-.job h3 { font-family: var(--body); font-size: 1.05rem; font-weight: 600; }
+.job h3 { font-family: var(--body); font-size: 1.05rem; font-weight: 600; line-height: 1.4; }
 .job h3 span { color: var(--muted); font-weight: 400; }
 .job ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.93rem; display: grid; gap: 4px; max-width: 70ch; }
-.kind { font-family: var(--mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.08em; padding: 2px 7px; border-radius: 5px; border: 1px solid var(--line); color: var(--muted); margin-left: 8px; vertical-align: 2px; white-space: nowrap; }
+.kind { font-family: var(--mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.08em; padding: 2px 7px; border-radius: 5px; border: 1px solid var(--line); color: var(--muted); margin-left: 4px; vertical-align: 2px; white-space: nowrap; }
 .kind.venture { border-color: var(--ok); color: var(--ok); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .chip { font-family: var(--mono); font-size: 0.7rem; padding: 3px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); }
@@ -124,7 +124,7 @@ section + section { border-top: 1px solid var(--line); }
 .case-body { display: grid; gap: 18px; align-content: start; min-width: 0; }
 .case-body h3 { font-size: 1.5rem; font-weight: 700; }
 .case-meta { display: flex; gap: 10px 16px; flex-wrap: wrap; align-items: center; color: var(--muted); }
-.tag { font-family: var(--mono); font-size: 0.72rem; padding: 3px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); }
+.tag { white-space: nowrap; font-family: var(--mono); font-size: 0.72rem; padding: 3px 8px; border-radius: 6px; background: var(--accent-soft); color: var(--accent); }
 .case dl { margin: 0; display: grid; gap: 14px; }
 .case dt { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
 .case dd { margin: 2px 0 0; max-width: 62ch; }
@@ -166,7 +166,7 @@ section + section { border-top: 1px solid var(--line); }
 .card.hide { display: none; }
 .card.fade { animation: cardIn .4s ease both; }
 @keyframes cardIn { from { opacity: 0; transform: translateY(10px) scale(.98); } }
-.card-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
 .card h2 { font-family: var(--display); font-size: 1rem; font-weight: 700; margin: 0; }
 .card p { color: var(--muted); font-size: 0.9rem; }
 .platforms { font-family: var(--mono); font-size: 0.7rem; color: var(--muted); }
@@ -263,7 +263,7 @@ footer { padding-block: 32px 48px; color: var(--muted); font-size: 0.85rem; bord
 .lang-btn:hover { text-decoration: none; border-color: var(--accent); color: var(--accent); }
 
 /* Arabic (RTL) */
-[dir="rtl"] { --display: "IBM Plex Sans Arabic", "Unbounded", system-ui, sans-serif; --body: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif; }
+[dir="rtl"] { --display: "IBM Plex Sans Arabic", "Unbounded", system-ui, sans-serif; --body: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif; --mono: "JetBrains Mono", "IBM Plex Sans Arabic", ui-monospace, monospace; }
 [dir="rtl"] body, [dir="rtl"] { line-height: 1.75; }
 [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] .brand, [dir="rtl"] .stat b, [dir="rtl"] .badge b { letter-spacing: 0; font-weight: 700; }
 [dir="rtl"] .label, [dir="rtl"] .case dt, [dir="rtl"] .kind { letter-spacing: 0; text-transform: none; font-family: var(--body); font-size: 0.8rem; }
@@ -277,7 +277,9 @@ footer { padding-block: 32px 48px; color: var(--muted); font-size: 0.85rem; bord
 [dir="rtl"] .timeline::before { left: auto; right: 7px; }
 [dir="rtl"] .job::before { left: auto; right: -27px; }
 [dir="rtl"] .job ul { padding-left: 0; padding-right: 18px; }
-[dir="rtl"] .kind { margin-left: 0; margin-right: 8px; }
+[dir="rtl"] .kind { margin-left: 0; margin-right: 4px; }
+[dir="rtl"] .job h3 { line-height: 1.7; }
+[dir="rtl"] .chip, [dir="rtl"] .pill { unicode-bidi: plaintext; }
 [dir="rtl"] .tree ul { margin: 0 6px 0 0; padding-left: 0; padding-right: 18px; border-left: 0; border-right: 1px solid var(--line); }
 [dir="rtl"] .tree li { padding: 3px 10px 3px 0; }
 [dir="rtl"] .tree ul > li::before { left: auto; right: -18px; }
@@ -353,6 +355,17 @@ section.page { padding-top: 40px; }
 .thumb { aspect-ratio: 16 / 10; overflow: hidden; border-radius: 10px; border: 1px solid var(--line); background: var(--screen); }
 .thumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
 
+/* Cards with a screenshot are laid out sideways, so they are as tall as the text-only cards next to them */
+@media (min-width: 601px) {
+  .grid { grid-auto-flow: dense; }
+  .card:has(.thumb) { grid-column: span 2; }
+  .card:has(.thumb), .feature:has(.thumb) { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); grid-template-rows: repeat(4, auto) 1fr; column-gap: 20px; }
+  .card > .thumb, .feature > .thumb { grid-row: 1 / -1; aspect-ratio: auto; min-height: 200px; position: relative; }
+  .card > .thumb img, .feature > .thumb img { position: absolute; inset: 0; }
+  .card:has(.thumb) > :not(.thumb), .feature:has(.thumb) > :not(.thumb) { grid-column: 2; }
+}
+@media (max-width: 960px) { .featured { grid-template-columns: 1fr; } }
+
 /* Previous / next case study, and the 404 page */
 .case-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 56px; }
 .case-nav-link { display: grid; gap: 4px; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--fg); transition: border-color .25s, transform .25s; }
@@ -384,11 +397,12 @@ section.page { padding-top: 40px; }
 
 /* Blog and articles */
 .post.hide { display: none; }
-.article { max-width: 760px; margin-inline: auto; }
+.article { max-width: 760px; margin-inline: auto; padding-block: 40px 72px; }
 .article-head { display: grid; gap: 14px; margin-bottom: 28px; }
 .article-head h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 700; line-height: 1.2; }
 .article-head .lead { color: var(--muted); font-size: 1.08rem; }
-.toc { border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 16px 20px; margin-bottom: 28px; display: grid; gap: 8px; }
+/* .toc is a <nav>, so it undoes the site header styles set on that element */
+.toc { position: static; margin-inline: 0; backdrop-filter: none; -webkit-backdrop-filter: none; border: 1px solid var(--line); background: var(--surface); border-radius: 14px; padding: 16px 20px; margin-bottom: 28px; display: grid; gap: 8px; }
 .toc ol { margin: 0; padding-inline-start: 1.2em; display: grid; gap: 4px; }
 .prose { font-size: 1.04rem; line-height: 1.85; overflow-wrap: anywhere; }
 .prose > * + * { margin-top: 1.1em; }
