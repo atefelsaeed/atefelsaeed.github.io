@@ -1,4 +1,4 @@
-/* Page behavior: mobile menu, hero (rotating words, phone slides, count-up), scroll reveal, scroll progress. */
+/* Page behavior: mobile menu, scroll reveal, scroll progress. */
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var T = window.SITE || {};
@@ -14,41 +14,6 @@
     menuBtn.setAttribute('aria-expanded', open);
   });
   navLinks.addEventListener('click', function (e) { if (e.target.tagName === 'A') { navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); } });
-
-  /* Rotating hero text */
-  var words = T.words || ['fintech products'];
-  var rot = document.getElementById('rotText');
-  if (rot && !reduce) {
-    var wi = 0, ci = words[0].length, deleting = true;
-    setTimeout(function tick() {
-      var w = words[wi];
-      if (deleting) { ci--; if (ci <= 0) { deleting = false; wi = (wi + 1) % words.length; } }
-      else { ci++; if (ci >= words[wi].length) { deleting = true; rot.textContent = words[wi]; setTimeout(tick, 2000); return; } }
-      rot.textContent = words[wi].slice(0, Math.max(ci, 0)) || '​';
-      setTimeout(tick, deleting ? 35 : 70);
-    }, 2200);
-  }
-
-  /* Phone slides */
-  var slides = document.querySelectorAll('.slide'), dots = document.querySelectorAll('.dots button'), si = 0, timer;
-  function go(i) {
-    si = i;
-    slides.forEach(function (s, k) { s.classList.toggle('on', k === i); });
-    dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
-  }
-  function auto() { clearInterval(timer); if (!reduce) timer = setInterval(function () { go((si + 1) % slides.length); }, 4200); }
-  dots.forEach(function (d) { d.addEventListener('click', function () { go(+d.getAttribute('data-go')); auto(); }); });
-  if (slides.length) auto();
-
-  /* Count-up */
-  function countUp(el) {
-    var target = +el.getAttribute('data-count'), sep = el.hasAttribute('data-sep'), t0 = null;
-    function fmt(v) { return sep ? v.toLocaleString('en-US') : String(v); }
-    if (reduce) { el.textContent = fmt(target); return; }
-    function step(ts) { if (!t0) t0 = ts; var p = Math.min((ts - t0) / 1400, 1); el.textContent = fmt(Math.round(target * (1 - Math.pow(1 - p, 3)))); if (p < 1) requestAnimationFrame(step); }
-    el.textContent = fmt(0); requestAnimationFrame(step);
-  }
-  document.querySelectorAll('[data-count]').forEach(countUp);
 
   /* Reveal on scroll: only items below the first screen get an entrance; everything shows within 3s regardless. */
   var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
@@ -72,11 +37,6 @@
     if (bars.length && !bars[0].closest('.reveal')) setTimeout(showBars, 200);
     setTimeout(function () { items.forEach(function (el) { el.classList.remove('pending'); }); showBars(); }, 3000);
   } else { showBars(); }
-
-  /* Spotlight on service cards */
-  document.querySelectorAll('.svc').forEach(function (c) {
-    c.addEventListener('pointermove', function (e) { var r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px'); });
-  });
 
   /* Scroll progress, back to top, active nav link */
   var prog = document.getElementById('progress'), toTop = document.getElementById('toTop');

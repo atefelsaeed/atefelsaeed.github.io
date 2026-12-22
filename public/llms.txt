@@ -31,6 +31,8 @@
 
 ## Articles
 
+- [Why Asr was five minutes late in Reykjavik](https://atefelsaeed.github.io/blog/asr-five-minutes-late/): an input read at midnight instead of noon, and the second calculator that found it
+- [The prayer time that was one hour wrong, one day a year](https://atefelsaeed.github.io/blog/prayer-time-one-hour-early/): a Dart DateTime rounding bug on the night the clock goes back
 - [How I built my bilingual portfolio without a framework](https://atefelsaeed.github.io/blog/portfolio-without-a-framework/): a static site in English and Arabic built by a Node script, and the tests that protect it
 - Six more Flutter and Dart articles are on [Medium](https://medium.com/@atefelsaid3)
 

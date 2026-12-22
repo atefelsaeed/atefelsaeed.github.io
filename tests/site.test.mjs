@@ -273,7 +273,7 @@ test('case-study pages: full content, breadcrumb and a way back', () => {
 test('client data (window.SITE) carries what the scripts need', () => {
   for (const p of pages) {
     const data = JSON.parse(/window\.SITE = (\{[\s\S]*?\});<\/script>/.exec(p.html)[1]);
-    assert.ok(data.all && data.words.length > 1 && data.strings.needName && data.strings.caseStudy, p.file);
+    assert.ok(data.all && data.strings.needName && data.strings.caseStudy, p.file);
     assert.ok(data.contact.wa && data.contact.email, p.file);
     for (const href of Object.values(data.cases)) assert.ok(byFile.has(fileOf(href)), `${p.file}: case link ${href}`);
     assert.equal(Object.keys(data.cases).length, shared.cases.length);

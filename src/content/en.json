@@ -3,9 +3,9 @@
   "rtl": false,
   "meta": {
     "title": "Atef Elsaeed | Senior Flutter Developer",
-    "description": "Atef Elsaeed — Senior Flutter Developer. Production mobile apps in fintech, government and consumer products.",
+    "description": "Senior Flutter developer in Cairo. Worked on a lending app with 500K+ downloads and built Dikirnis On, Miqat and Belmally ERP. Open to remote roles.",
     "ogTitle": "Atef Elsaeed | Senior Flutter Developer",
-    "ogDescription": "Production Flutter apps in fintech, government and consumer products.",
+    "ogDescription": "Flutter apps in fintech, government and consumer products, and a few of my own.",
     "fonts": "https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
   },
   "ui": {
@@ -20,10 +20,10 @@
     "hire": "Hire me",
     "links": [
       { "id": "top", "t": "Home" },
-      { "id": "about", "t": "About" },
-      { "id": "services", "t": "Services" },
-      { "id": "experience", "t": "Experience" },
       { "id": "work", "t": "Projects" },
+      { "id": "experience", "t": "Experience" },
+      { "id": "services", "t": "Services" },
+      { "id": "about", "t": "About" },
       { "id": "skills", "t": "Skills" },
       { "id": "blog", "t": "Blog" },
       { "id": "contact", "t": "Contact" }
@@ -33,13 +33,15 @@
     "avatarAlt": "Atef Elsaeed",
     "greet": "Hi, I'm Atef Elsaeed",
     "status": "Open to senior Flutter roles (remote or Cairo) & selected freelance",
-    "titlePre": "I build Flutter apps for ",
-    "lede": "Senior Flutter Developer with 5+ years shipping production apps on Android and iOS. Clean architecture, fast and stable apps, and full ownership from the first screen to the store release.",
+    "title": "I build Flutter apps, and I run a few of my own.",
+    "lede": "Senior Flutter developer in Cairo, 5+ years in. I worked on a lending app with 500K+ downloads, cut a Hajj app from 250 MB to 85 MB, and I'm the only mobile developer behind Dikirnis On, which has 5,000+ users.",
     "viewProjects": "View projects",
     "downloadCv": "Download CV",
     "whatsapp": "WhatsApp",
-    "previewLabel": "Preview of apps I built",
-    "dotsLabel": "Choose app preview"
+    "shots": [
+      { "name": "Dikirnis On", "alt": "Home screen of the Dikirnis On app", "src": "assets/shots/dikirnis-home.jpg", "height": "1082", "href": "/projects/dikirnis/" },
+      { "name": "Miqat", "alt": "Home screen of the Miqat app", "src": "assets/shots/miqat-home.jpg", "height": "1097", "href": "/projects/miqat/" }
+    ]
   },
   "stats": [
     { "id": "years", "label": "years with Flutter" },
@@ -47,72 +49,32 @@
     { "id": "sulfah", "label": "downloads on Sulfah" },
     { "id": "dikirnis", "label": "Dikirnis On users" }
   ],
-  "slides": [
-    {
-      "id": "dikirnis", "name": "Dikirnis On", "sub": "10+ sectors",
-      "tiles": ["Doctors", "Jobs", "Market", "Offers", "Services", "Education", "Sports", "Food"],
-      "newTile": "New sector",
-      "cards": [{ "b": "5,000+ users · 650+ businesses", "s": "since the May 2026 launch" }]
-    },
-    {
-      "id": "miqat", "name": "Miqat", "sub": "Islamic companion",
-      "prayers": [
-        { "n": "Fajr", "s": "Adhan on" },
-        { "n": "Dhuhr", "s": "Adhan on" },
-        { "n": "Asr · next", "s": "notify", "next": true },
-        { "n": "Maghrib", "s": "Adhan on" },
-        { "n": "Isha", "s": "Adhan on" }
-      ],
-      "cards": [{ "b": "Tajweed Mushaf · Quran audio", "s": "free and ad-free" }]
-    },
-    {
-      "id": "prime-source", "name": "Prime Source", "sub": "Hajj operations",
-      "meters": [{ "label": "Before · 250 MB" }, { "label": "After · 85 MB", "after": true }],
-      "cards": [
-        { "b": "−65% app size", "s": "re-architected, dead code and duplicate assets removed" },
-        { "b": "5 user roles", "s": "pilgrim, supervisor, sheikh, doctor, barber" }
-      ]
-    }
-  ],
   "about": {
     "label": "About me",
     "title": "Developer, team lead, and co-founder",
     "portraitAlt": "Portrait of Atef Elsaeed",
-    "badges": [
-      { "b": "5+ yrs", "s": "Flutter in production" },
-      { "b": "3× founder", "s": "Adrenaline · Dikirnis On · Belmally" }
-    ],
     "paras": [
       "I'm <strong>Atef Elsaeed</strong>, a Senior Flutter Developer based in Cairo. Since 2021 I've built and maintained mobile apps for fintech companies, government bodies and consumer products, including a lending app with <strong>500K+ downloads</strong>.",
-      "I like owning the whole path: architecture, development, testing and the release to App Store and Google Play. I care about apps that stay fast and stable as they grow, and I once made a large Hajj app <strong>65% smaller</strong> by rebuilding its structure.",
+      "I like owning the whole path: architecture, development, testing and the release to App Store and Google Play. I care about apps that stay fast and stable as they grow.",
       "Outside my day job I run three products. I lead the tech team at <strong>Adrenaline Platform</strong>, which has passed 9,000 users on Google Play and the App Store. I'm the only mobile developer behind <strong>Dikirnis On</strong>, a local super-app that has 5,000+ users since its May 2026 launch. And I'm building <strong>Belmally</strong>, a multi-tenant ERP, on my own."
     ],
-    "hl": [
-      { "t": "Flutter & Dart", "d": "Production apps on Android and iOS from one codebase." },
-      { "t": "Clean Architecture", "d": "Layered, testable code that stays easy to change." },
-      { "t": "Team leadership", "d": "Led teams of 10+ engineers, sprints and code reviews." },
-      { "t": "Product ownership", "d": "From idea to store launch and real users." }
+    "facts": [
+      { "t": "Based in", "d": "Cairo, Egypt (UTC+2, UTC+3 in summer)" },
+      { "t": "Open to", "d": "Senior Flutter roles, remote or in Cairo, and selected freelance projects" },
+      { "t": "Languages", "d": "Arabic (native), English (comfortable in technical discussions and interviews)" },
+      { "t": "Education", "d": "B.Sc. in Computer Science, Mansoura University, 2015–2019" }
     ]
   },
   "services": {
     "label": "Services",
-    "title": "How I can help your team",
-    "intro": "Hire me full-time, part-time or for a defined project.",
+    "title": "What you can hire me for",
+    "intro": "Full-time, part-time or a defined project. Next to each one is where I have already done it.",
     "items": [
-      { "t": "Flutter app development", "d": "New Android and iOS apps from one codebase, built to production standard from day one." },
-      { "t": "Performance & app size", "d": "Find what slows your app or bloats it, then fix it. Rebuilds, startup time, memory and download size." },
-      { "t": "Architecture & refactoring", "d": "Move a messy codebase to Clean Architecture with Bloc or Riverpod, without stopping feature work." },
-      { "t": "Payments & fintech", "d": "Stripe, Tabby, Tamara and Kashier integrations, financial flows and secure handling of user data." },
-      { "t": "Firebase & real-time", "d": "Auth, Firestore, push notifications with FCM, analytics and crash reporting, plus WebSockets and SignalR." },
-      { "t": "Store releases & CI/CD", "d": "App Store and Google Play publishing, review fixes, and automated builds with Codemagic or GitHub Actions." }
-    ],
-    "howLabel": "How I work",
-    "howTitle": "From first call to a live app",
-    "steps": [
-      { "t": "Understand", "d": "Talk through the product, the users and the deadline. Agree on scope before writing code." },
-      { "t": "Architect", "d": "Pick the structure, state management and API contracts so the app can grow without rewrites." },
-      { "t": "Build & test", "d": "Ship in short cycles with regular builds you can try, code reviews and tests on the critical flows." },
-      { "t": "Release & monitor", "d": "Publish to both stores, then watch crashes and performance and keep improving." }
+      { "t": "A new app, from the first screen to both stores", "d": "I built <a href=\"/projects/dikirnis/\">Dikirnis On</a> alone on the mobile side: a customer app, a merchant app, and categories the team changes from the dashboard with no app update." },
+      { "t": "An app that is too big or too slow", "d": "<a href=\"/projects/prime-source/\">Prime Source</a> went from 250 MB to 85 MB. I removed duplicate assets, dead code and unused packages, then rebuilt its structure." },
+      { "t": "Fintech and payments", "d": "Core lending features on Sulfah (500K+ downloads) and salary advances on QSalary (40K+). I have also integrated Stripe, Tabby, Tamara and Kashier." },
+      { "t": "A codebase that is hard to change", "d": "I move it to Clean Architecture with Bloc or Riverpod in steps, so features keep shipping. <a href=\"/projects/reposphere/\">RepoSphere</a> is open source, so you can read how I structure one." },
+      { "t": "Leading a mobile team", "d": "I hired and led 10+ engineers at GatePlus, and I lead mobile, backend and DevOps at Adrenaline: planning, code reviews and releases." }
     ]
   },
   "experience": {
@@ -439,7 +401,6 @@
   },
   "app": {
     "all": "All",
-    "words": ["fintech products", "local super-apps", "government services", "Hajj operations", "e-commerce apps"],
     "strings": {
       "platforms": "Android · iOS",
       "caseStudy": "Case study",

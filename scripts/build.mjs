@@ -128,7 +128,6 @@ function languageData(shared, langs, code, articles) {
   ];
   data.clientData = {
     all: data.app.all,
-    words: data.app.words,
     strings: data.app.strings,
     contact: { email: data.contact.email, wa: data.contact.wa },
     cases: Object.fromEntries(data.cases.map((c) => [c.id, `/${data.page.base}projects/${c.id}/`])),

@@ -45,32 +45,21 @@
   "nav": {
     "links": [
       { "id": "top" },
-      { "id": "about" },
-      { "id": "services" },
-      { "id": "experience", "page": "experience" },
       { "id": "work", "page": "projects" },
+      { "id": "experience", "page": "experience" },
+      { "id": "services" },
+      { "id": "about" },
       { "id": "skills" },
       { "id": "blog", "page": "blog" },
       { "id": "contact" }
     ]
   },
   "stats": [
-    { "id": "years", "count": 5, "text": "5", "suffix": "+" },
-    { "id": "apps", "count": 15, "text": "15", "suffix": "+" },
-    { "id": "sulfah", "count": 500, "text": "500", "suffix": "K+" },
-    { "id": "dikirnis", "count": 5000, "text": "5,000", "suffix": "+", "sep": true }
+    { "id": "years", "text": "5", "suffix": "+" },
+    { "id": "apps", "text": "15", "suffix": "+" },
+    { "id": "sulfah", "text": "500", "suffix": "K+" },
+    { "id": "dikirnis", "text": "5,000", "suffix": "+" }
   ],
-  "slides": [
-    { "id": "dikirnis", "icon": "DO", "gradient": "linear-gradient(135deg,#0A63C2,#12A3C9)" },
-    { "id": "miqat", "icon": "M", "gradient": "linear-gradient(135deg,#0E7C6B,#3CC4AE)" },
-    { "id": "prime-source", "icon": "PS", "gradient": "linear-gradient(135deg,#7A4BD1,#B07CFF)" }
-  ],
-  "about": {
-    "hl": [{ "icon": "mobile" }, { "icon": "layers" }, { "icon": "team" }, { "icon": "product" }]
-  },
-  "services": {
-    "items": [{ "icon": "mobile" }, { "icon": "bolt" }, { "icon": "layers" }, { "icon": "card" }, { "icon": "bell" }, { "icon": "upload" }]
-  },
   "cases": [
     {
       "id": "dikirnis",
@@ -143,6 +132,8 @@
     ]
   },
   "articles": [
+    { "id": "asr-five-minutes-late", "date": "2026-12-22", "category": "mobile" },
+    { "id": "prayer-time-one-hour-early", "date": "2026-12-22", "category": "mobile" },
     { "id": "portfolio-without-a-framework", "date": "2026-10-28", "category": "general" }
   ],
   "blog": {
