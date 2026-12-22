@@ -16,7 +16,7 @@
 - [Prime Source](https://atefelsaeed.github.io/projects/prime-source/): Hajj operations app, cut from 250 MB to 85 MB
 - [Miqat](https://atefelsaeed.github.io/projects/miqat/): free, ad-free Islamic companion app
 - [RepoSphere](https://atefelsaeed.github.io/projects/reposphere/): one dashboard for GitHub, GitLab, Azure DevOps and Gitea repos, PRs and issues
-- [Belmally ERP](https://atefelsaeed.github.io/projects/belmally/): ERP with a web app, a desktop POS and a mobile sales app
+- [Belmally ERP](https://atefelsaeed.github.io/projects/belmally/): ERP with a web app, a desktop POS and a mobile sales app, in a pilot with its first shop
 - [XPrinter](https://atefelsaeed.github.io/projects/xprinter/): Android app that prints PDFs on 80 mm Bluetooth thermal printers, used by a client
 
 ## Other published apps
