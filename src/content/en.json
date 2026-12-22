@@ -90,7 +90,7 @@
       },
       {
         "current": true, "when": "May 2026 – now", "role": "Founder & Sole Developer", "org": "Belmally ERP", "kind": "Venture", "venture": true,
-        "bullets": ["Multi-tenant ERP: a NestJS API, a React dashboard, a Flutter desktop POS and a Flutter field-sales app", "Double-entry accounting that posts itself from sales, purchases, expenses and returns", "About 520 automated tests, shared API contract tests and CI/CD with GitHub Actions"],
+        "bullets": ["Multi-tenant ERP: a NestJS API, a React dashboard, a Flutter desktop POS and a Flutter field-sales app", "Double-entry accounting that posts itself from sales, purchases, expenses and returns", "More than 2,100 automated tests, shared API contract tests and CI/CD with GitHub Actions"],
         "chips": ["NestJS", "React", "Flutter"]
       },
       {
@@ -283,12 +283,12 @@
       "title": "Belmally ERP",
       "summary": [
         { "dt": "Context", "dd": "A multi-tenant ERP for distribution, retail and light manufacturing businesses. One core (inventory, sales, double-entry accounting, purchasing, expenses, reports) with industry modules that are switched on per customer: manufacturing, device and warranty tracking, installments, maintenance, approvals, CRM and multi-branch." },
-        { "dt": "Status", "dd": "In development, with no customers yet. Built alone since May 2026: 45 API controllers, 82 database entities and four apps that share one API." }
+        { "dt": "Status", "dd": "In development, with no customers yet. Built alone since May 2026: 48 API controllers, 102 database entities and four apps that share one API." }
       ],
       "more": [
         { "dt": "My role", "dd": "Founder and the only developer: product scope, database and API design, the accounting engine, all four apps, the Docker setup and the CI/CD pipeline." },
         { "dt": "Key decisions", "dd": "Every financial action posts its own double-entry journal lines, so the books can't drift away from sales, purchases, expenses and returns. Stock is an append-only ledger. Every table carries a tenant id taken from the login token. Document numbers are issued under a database lock, so two cashiers never get the same invoice number. Modules are feature flags per customer, so one code base can serve a supermarket and a repair shop. Arabic is the default language, with English and right-to-left layouts on all four apps." },
-        { "dt": "Quality", "dd": "One shared API contract file is checked by the backend, the web app, the desktop app and the mobile app, so the API and its clients can't drift apart. About 520 automated tests across the four apps, end-to-end scripts that run against a real server and database, and a CI pipeline that also checks that the migrations build the same schema as the entities." },
+        { "dt": "Quality", "dd": "One shared API contract file is checked by the backend, the web app, the desktop app and the mobile app, so the API and its clients can't drift apart. More than 2,100 automated tests across the four apps, end-to-end scripts that run against a real server and database, and a CI pipeline that also checks that the migrations build the same schema as the entities." },
         { "dt": "Next", "dd": "Still open: Egyptian e-invoicing (ETA), which waits for a real customer; push-notification setup; and testing receipt printing and camera barcode scanning on real devices." }
       ],
       "asideLabel": "How Belmally is put together",
