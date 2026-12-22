@@ -261,7 +261,8 @@
         { "dt": "What it shows", "dd": "Running a feature-rich app alone, from scheduling Adhan notifications to playing Quran recitation by several reciters, while keeping many modules consistent in one codebase." }
       ],
       "more": [
-        { "dt": "My role", "dd": "Everything: product decisions, design, Flutter development, audio, notifications and store releases on both platforms." }
+        { "dt": "My role", "dd": "Everything: product decisions, design, Flutter development, audio, notifications and store releases on both platforms." },
+        { "dt": "Open source", "dd": "I moved the prayer-time engine out of the app into global_prayer_times, a tested Dart package on pub.dev that any app can use." }
       ],
       "asideLabel": "Miqat modules",
       "shots": [{ "alt": "Miqat home with prayer times" }, { "alt": "Miqat Quran surah list" }, { "alt": "Miqat Tajweed Mushaf" }],
@@ -451,6 +452,7 @@
   },
   "projects": [
     { "id": "reposphere", "n": "RepoSphere", "c": "Open source", "d": "One dashboard for GitHub, GitLab, Azure DevOps and Gitea repos, PRs, issues and notifications. Flutter web-first, Clean Architecture, Riverpod, CI.", "m": "In active development", "links": [{ "label": "Live demo" }, null] },
+    { "id": "global-prayer-times", "n": "global_prayer_times", "c": "Open source", "d": "Dart package on top of adhan, taken from Miqat: high-latitude and polar rules, the device clock change, a noon-shadow Asr fix and an Umm al-Qura correction. Cross-checked against a second calculator.", "m": "Published on pub.dev" },
     { "id": "belmally", "n": "Belmally ERP", "c": "Enterprise", "d": "Multi-tenant ERP for distribution, retail and light manufacturing: a NestJS API, a React dashboard, a Flutter desktop POS and a field-sales app. Built solo.", "m": "In development" },
     { "id": "qsalary", "n": "QSalary", "c": "Fintech", "d": "Earned wage access app. Led development of financial flows, authentication and deep linking.", "m": "40K+ downloads · no longer on the stores" },
     { "id": "sulfah", "n": "Sulfah", "c": "Fintech", "d": "Lending app. Built iOS Live Activities, deep linking, secure auth and improved onboarding.", "m": "500K+ downloads" },

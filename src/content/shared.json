@@ -101,7 +101,8 @@
       "pkg": "com.miqat.islamic",
       "links": [
         { "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.miqat.islamic" },
-        { "label": "App Store", "url": "https://apps.apple.com/us/app/id6782164550" }
+        { "label": "App Store", "url": "https://apps.apple.com/us/app/id6782164550" },
+        { "label": "pub.dev", "url": "https://pub.dev/packages/global_prayer_times" }
       ],
       "shots": [{ "src": "assets/shots/miqat-home.jpg", "w": 540, "h": 1097 }, { "src": "assets/shots/miqat-quran.jpg", "w": 540, "h": 1097 }, { "src": "assets/shots/miqat-mushaf.jpg", "w": 540, "h": 1097 }]
     },
@@ -158,6 +159,7 @@
   },
   "projects": [
     { "id": "reposphere", "thumb": "assets/shots/reposphere-inbox.jpg", "links": [{ "url": "https://atefelsaeed.github.io/RepoSphere/" }, { "label": "GitHub", "url": "https://github.com/atefelsaeed/RepoSphere" }] },
+    { "id": "global-prayer-times", "platforms": "Dart · Flutter", "links": [{ "label": "pub.dev", "url": "https://pub.dev/packages/global_prayer_times" }, { "label": "GitHub", "url": "https://github.com/atefelsaeed/global_prayer_times" }] },
     { "id": "belmally", "thumb": "assets/shots/belmally-platforms.jpg" },
     { "id": "qsalary", "links": [{ "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=app.qsalary.com" }, { "label": "App Store", "url": "https://apps.apple.com/jp/app/qsalary/id1580559019" }] },
     { "id": "sulfah", "links": [{ "label": "Google Play", "url": "https://play.google.com/store/apps/details?id=com.sulfah" }, { "label": "App Store", "url": "https://apps.apple.com/sa/app/id1523225841" }] },
