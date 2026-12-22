@@ -20,7 +20,7 @@
 .stat { padding: 18px 16px 0 0; display: grid; gap: 2px; }
 .stat + .stat { padding-left: 16px; border-left: 1px solid var(--line); }
 .stat b { font-family: var(--display); font-size: clamp(1.3rem, 2.8vw, 1.9rem); font-weight: 700; font-variant-numeric: tabular-nums; }
-.stat span { color: var(--muted); font-size: 0.82rem; line-height: 1.4; }
+.stat > span { color: var(--muted); font-size: 0.82rem; line-height: 1.4; }
 
 /* Phone */
 .phone-stage { display: grid; place-items: center; perspective: 1200px; }
